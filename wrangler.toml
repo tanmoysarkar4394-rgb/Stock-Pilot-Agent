@@ -1,0 +1,14 @@
+name = "logimind-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "logimind-db"
+database_id = "PASTE_ID_FROM_wrangler_d1_create"
+
+[vars]
+# Your site's origin (or "*" while testing). Example: "https://logimind.pages.dev"
+ALLOWED_ORIGIN = "*"
+
+# Optional shared secret:  npx wrangler secret put API_KEY
